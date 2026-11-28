@@ -1903,7 +1903,7 @@
    "form": true,
    "gtm": true,
    "index": true,
-   "turmas": true
+   "turmas": false
   },
   "/cursos/pos-graduacao-lato-sensu-em-longevidade-feminina-climaterio-saude-metabolica-e-prevencao-na-mulher/": {
    "cta": true,
@@ -3440,17 +3440,9 @@
    "/cursos/fellowship-em-endoscopia-digestiva-alta-diagnostica-clinica-endhos/",
    "/cursos/fellowship-em-endoscopia-digestiva-alta-diagnostica-dra-keila-matos/"
   ],
-  "_rodizio": 110
+  "_rodizio": 130
  },
  "falhas": {
-  "cetrus|/cursos/pos-graduacao-lato-sensu-em-intervencao-em-dor/|turmas": {
-   "alertado": true,
-   "desde": "2026-11-28T03:22:43-03:00",
-   "desde_s": 1795846963.2138004,
-   "msg": "Curso sem turma para escolher, o aluno não consegue se inscrever",
-   "ultimo_alerta": 1795846963.2138004,
-   "vezes": 1
-  },
   "cetrus|/cursos/pratica-em-medicina-interna/|turmas": {
    "alertado": true,
    "desde": "2026-11-28T05:26:39-03:00",
