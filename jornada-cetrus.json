@@ -914,7 +914,7 @@
   },
   "/cursos/fellowship-em-us-tv-avancado-e-endometriose-dr-fernando-guastella/": {
    "cta": true,
-   "form": false,
+   "form": true,
    "gtm": true,
    "index": true
   },
@@ -3440,7 +3440,7 @@
    "/cursos/fellowship-em-endoscopia-digestiva-alta-diagnostica-clinica-endhos/",
    "/cursos/fellowship-em-endoscopia-digestiva-alta-diagnostica-dra-keila-matos/"
   ],
-  "_rodizio": 469
+  "_rodizio": 30
  },
  "falhas": {
   "cetrus|/cursos/colposcopia/|turmas": {
