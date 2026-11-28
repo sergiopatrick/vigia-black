@@ -2489,7 +2489,7 @@
    "form": true,
    "gtm": true,
    "index": true,
-   "turmas": true
+   "turmas": false
   },
   "/cursos/pratica-em-ultrassonografia-transvaginal-e-pelvica/": {
    "cta": true,
@@ -3440,17 +3440,9 @@
    "/cursos/fellowship-em-endoscopia-digestiva-alta-diagnostica-clinica-endhos/",
    "/cursos/fellowship-em-endoscopia-digestiva-alta-diagnostica-dra-keila-matos/"
   ],
-  "_rodizio": 170
+  "_rodizio": 190
  },
  "falhas": {
-  "cetrus|/cursos/pratica-em-medicina-interna/|turmas": {
-   "alertado": true,
-   "desde": "2026-11-28T05:26:39-03:00",
-   "desde_s": 1795854399.3958523,
-   "msg": "Curso sem turma para escolher, o aluno não consegue se inscrever",
-   "ultimo_alerta": 1795854399.3958523,
-   "vezes": 1
-  },
   "cetrus|/cursos/ultrassonografia-da-bolsa-testicular-e-penis/|turmas": {
    "alertado": true,
    "desde": "2026-11-28T06:24:18-03:00",
