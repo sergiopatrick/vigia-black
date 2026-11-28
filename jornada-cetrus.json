@@ -2724,7 +2724,7 @@
    "form": true,
    "gtm": true,
    "index": true,
-   "turmas": true
+   "turmas": false
   },
   "/cursos/ultrassonografia-dermatologica/": {
    "cta": true,
@@ -2805,7 +2805,7 @@
    "form": true,
    "gtm": true,
    "index": true,
-   "turmas": true
+   "turmas": false
   },
   "/cursos/ultrassonografia-em-medicina-interna/": {
    "cta": true,
@@ -3440,25 +3440,9 @@
    "/cursos/fellowship-em-endoscopia-digestiva-alta-diagnostica-clinica-endhos/",
    "/cursos/fellowship-em-endoscopia-digestiva-alta-diagnostica-dra-keila-matos/"
   ],
-  "_rodizio": 190
+  "_rodizio": 210
  },
  "falhas": {
-  "cetrus|/cursos/ultrassonografia-da-bolsa-testicular-e-penis/|turmas": {
-   "alertado": true,
-   "desde": "2026-11-28T06:24:18-03:00",
-   "desde_s": 1795857858.0266237,
-   "msg": "Curso sem turma para escolher, o aluno não consegue se inscrever",
-   "ultimo_alerta": 1795857858.0266237,
-   "vezes": 1
-  },
-  "cetrus|/cursos/ultrassonografia-em-hernias-da-regiao-inguinal-e-da-parede-abdominal/|turmas": {
-   "alertado": true,
-   "desde": "2026-11-28T06:24:18-03:00",
-   "desde_s": 1795857858.0266237,
-   "msg": "Curso sem turma para escolher, o aluno não consegue se inscrever",
-   "ultimo_alerta": 1795857858.0266237,
-   "vezes": 1
-  },
   "cetrus|/cursos/ultrassonografia-point-of-care-em-emergencia-e-uti/|turmas": {
    "alertado": true,
    "desde": "2026-11-28T08:22:29-03:00",
