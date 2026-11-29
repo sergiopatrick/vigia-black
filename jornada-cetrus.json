@@ -2914,7 +2914,7 @@
    "form": true,
    "gtm": true,
    "index": true,
-   "turmas": true
+   "turmas": false
   },
   "/cursos/ultrassonografia-point-of-care-neonatal/": {
    "cta": true,
@@ -3440,16 +3440,7 @@
    "/cursos/fellowship-em-endoscopia-digestiva-alta-diagnostica-clinica-endhos/",
    "/cursos/fellowship-em-endoscopia-digestiva-alta-diagnostica-dra-keila-matos/"
   ],
-  "_rodizio": 230
+  "_rodizio": 250
  },
- "falhas": {
-  "cetrus|/cursos/ultrassonografia-point-of-care-em-emergencia-e-uti/|turmas": {
-   "alertado": true,
-   "desde": "2026-11-28T08:22:29-03:00",
-   "desde_s": 1795864949.5309374,
-   "msg": "Curso sem turma para escolher, o aluno não consegue se inscrever",
-   "ultimo_alerta": 1795864949.5309374,
-   "vezes": 1
-  }
- }
+ "falhas": {}
 }
