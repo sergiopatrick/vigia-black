@@ -1,4 +1,12 @@
 {
  "base": {},
- "falhas": {}
+ "falhas": {
+  "cetrus|no-ar|/": {
+   "alertado": false,
+   "desde": "2026-11-30T14:15:44-03:00",
+   "desde_s": 1796058944.0878313,
+   "msg": "/ respondeu 429",
+   "vezes": 1
+  }
+ }
 }
