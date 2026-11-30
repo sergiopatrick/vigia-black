@@ -176,10 +176,10 @@
   },
   "/cursos/ecocardiografia-fetal/": {
    "cta": true,
-   "form": true,
+   "form": false,
    "gtm": true,
    "index": true,
-   "turmas": true
+   "turmas": false
   },
   "/cursos/ecocardiografia-funcional-para-neonatologistas-e-pediatras/": {
    "cta": true,
@@ -3440,24 +3440,7 @@
    "/cursos/fellowship-em-endoscopia-digestiva-alta-diagnostica-clinica-endhos/",
    "/cursos/fellowship-em-endoscopia-digestiva-alta-diagnostica-dra-keila-matos/"
   ],
-  "_rodizio": 32
+  "_rodizio": 52
  },
- "falhas": {
-  "cetrus|/cursos/ecocardiografia-fetal/|formulario": {
-   "alertado": true,
-   "desde": "2026-11-29T20:27:49-03:00",
-   "desde_s": 1795994869.366128,
-   "msg": "Formulário de contato sumiu da página",
-   "ultimo_alerta": 1795994869.366128,
-   "vezes": 1
-  },
-  "cetrus|/cursos/ecocardiografia-fetal/|turmas": {
-   "alertado": true,
-   "desde": "2026-11-29T20:27:49-03:00",
-   "desde_s": 1795994869.366128,
-   "msg": "Curso sem turma para escolher, o aluno não consegue se inscrever",
-   "ultimo_alerta": 1795994869.366128,
-   "vezes": 1
-  }
- }
+ "falhas": {}
 }
