@@ -2,7 +2,6 @@
  "base": {
   "/": {
    "notas": [
-    33,
     42,
     35,
     33,
@@ -16,12 +15,12 @@
     38,
     38,
     38,
-    34
+    34,
+    30
    ]
   },
   "/cursos/pos-graduacao-lato-sensu-em-ressonancia-magnetica-musculoesqueletica/": {
    "notas": [
-    32,
     35,
     32,
     30,
@@ -35,12 +34,12 @@
     34,
     33,
     35,
+    29,
     29
    ]
   },
   "/vitrine/": {
    "notas": [
-    39,
     43,
     36,
     36,
@@ -54,7 +53,8 @@
     41,
     42,
     43,
-    39
+    39,
+    34
    ]
   }
  },
