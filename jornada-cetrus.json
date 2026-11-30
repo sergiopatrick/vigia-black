@@ -3127,7 +3127,6 @@
    "/cursos/fellowship-ultrassonografia-geral-clinica-irradial/",
    "/cursos/pos-graduacao-lato-sensu-em-ultrassonografia-geral-dr-wiliam-joubert/",
    "/cursos/pos-graduacao-lato-sensu-em-ultrassonografia-geral-dra-danielly-sombra/",
-   "/cursos/pos-graduacao-ultrassonografia-geral-patos-pb/",
    "/cursos/pos-graduacao-lato-sensu-em-ultrassonografia-geral-dr-marcio-brandao/",
    "/cursos/curso-de-mamografia/",
    "/cursos/ultrassonagria-transvaginal-para-pesquisa-de-endometriose-dra-suzy-cunha/",
@@ -3166,7 +3165,6 @@
    "/cursos/fellowship-em-ecocardiografia-dra-polyana-brandao/",
    "/cursos/fellowship-em-ecocardiografia-fetal-dr-marcelo-kozak/",
    "/cursos/fellowship-em-ecocardiografia-dra-isabela-nobre/",
-   "/cursos/fellowship-colonoscopia-diagnostica-gastrocenter/",
    "/cursos/intervencoes-na-mama-guiadas-por-ultrassonografia/",
    "/cursos/capacitacao-imersiva-em-ecmo/",
    "/cursos/emergencias-obstetricas/",
@@ -3203,12 +3201,10 @@
    "/cursos/formacao-basica-em-ultrassonografia-para-o-paciente-critico/",
    "/cursos/pos-graduacao-lato-sensu-em-ginecologia-endocrina-e-reprodutiva-dras-carolina-andrade-e-rayana-campos/",
    "/cursos/intervencao-e-manejo-das-cefaleias-2/",
-   "/cursos/fellowship-em-cirurgia-de-endometriose-profunda-multiorgaos-dr-melisandro-lacerda-e-dr-tarcisio-carneiro/",
    "/cursos/pos-graduacao-lato-sensu-em-ultrassonografia-geral-dra-edna-cristina-padula-castro-prieto/",
    "/cursos/fellowship-em-ecocardiografia-dra-mariana-jabur/",
    "/cursos/pos-graduacao-histeroscopia-cirurgica-porto-alegre/",
    "/cursos/pos-graduacao-em-mba-medicina-e-negocios-sanar/",
-   "/cursos/pos-graduacao-ultrassonografia-geral-mossoro-rn/",
    "/cursos/artroscopia-de-quadril-com-treinamento-em-cadaver-fresh-frozen/",
    "/cursos/ultrassonografia-transfontanelar/",
    "/cursos/artroscopia-basica-do-tornozelo/",
@@ -3438,9 +3434,13 @@
    "/cursos/fellowship-em-endoscopia-digestiva-alta-diagnostica-clinica-endhos/",
    "/cursos/fellowship-em-endoscopia-digestiva-alta-diagnostica-dra-keila-matos/",
    "/cursos/pos-graduacao-lato-sensu-em-reumatologia/",
-   "/cursos/pos-graduacao-lato-sensu-em-ultrassonografia-geral-dr-messias-mendonca-2/"
+   "/cursos/pos-graduacao-lato-sensu-em-ultrassonografia-geral-dr-messias-mendonca-2/",
+   "/cursos/fellowship-colonoscopia-diagnostica-gastrocenter/",
+   "/cursos/fellowship-em-cirurgia-de-endometriose-profunda-multiorgaos-dr-melisandro-lacerda-e-dr-tarcisio-carneiro/",
+   "/cursos/pos-graduacao-ultrassonografia-geral-mossoro-rn/",
+   "/cursos/pos-graduacao-ultrassonografia-geral-patos-pb/"
   ],
-  "_rodizio": 152
+  "_rodizio": 172
  },
  "falhas": {}
 }
